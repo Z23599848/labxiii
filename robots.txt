@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /verify
+Disallow: /welcome
+Disallow: /c/
+Disallow: /d/
+Disallow: /oauth/
+Disallow: /search
+
+Sitemap: https://labxiii.org/sitemap.xml

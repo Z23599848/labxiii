@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRC Technical Docs &amp; MCP Hardware Protocol | LabXIII</title>
+  <meta name="description" content="Technical architecture, 1080p60 HDMI-CSI &amp; USB-C OTG HID specs, Zero Trust security bridge, and Model Context Protocol (MCP) tool reference for LabXIII SRC.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://labxiii.org/docs">
+
+  <!-- Open Graph / LinkedIn / Facebook -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LabXIII">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:url" content="https://labxiii.org/docs">
+  <meta property="og:title" content="SRC Technical Docs &amp; MCP Hardware Protocol | LabXIII">
+  <meta property="og:description" content="Technical architecture, 1080p60 HDMI-CSI &amp; USB-C OTG HID specs, Zero Trust security bridge, and Model Context Protocol (MCP) tool reference for LabXIII SRC.">
+  <meta property="og:image" content="https://labxiii.org/og-src-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="LabXIII Semantic Remote Control (SRC) Out-of-Band AI KVM Hardware Appliance">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://labxiii.org/docs">
+  <meta name="twitter:title" content="SRC Technical Docs &amp; MCP Hardware Protocol | LabXIII">
+  <meta name="twitter:description" content="Technical architecture, 1080p60 HDMI-CSI &amp; USB-C OTG HID specs, Zero Trust security bridge, and Model Context Protocol (MCP) tool reference for LabXIII SRC.">
+  <meta name="twitter:image" content="https://labxiii.org/og-src-card.jpg">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon-180x180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261208">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://labxiii.org/docs#article",
+        "headline": "Semantic Remote Control (SRC) Technical Documentation & MCP Hardware Protocol",
+        "description": "Technical architecture, 1080p60 HDMI-CSI & USB-C OTG HID specs, Zero Trust security bridge, and Model Context Protocol (MCP) tool reference for LabXIII SRC.",
+        "url": "https://labxiii.org/docs",
+        "image": "https://labxiii.org/og-src-card.jpg",
+        "datePublished": "2026-12-08",
+        "dateModified": "2026-12-08",
+        "author": {
+          "@type": "Organization",
+          "name": "Lab XIII Ltd",
+          "url": "https://labxiii.org/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Lab XIII Ltd",
+          "url": "https://labxiii.org/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://labxiii.org/logo_white.png"
+          }
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://labxiii.org/docs#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://labxiii.org/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Docs & MCP Spec",
+            "item": "https://labxiii.org/docs"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://labxiii.org/docs#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Semantic Remote Control (SRC)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Semantic Remote Control (SRC) is an out-of-band AI KVM hardware appliance engineered by Lab XIII Ltd. It plugs into a target computer's HDMI and USB ports to give authorized AI agents autonomous screen perception at 1080p 60 FPS and hardware keyboard/mouse actuation without installing agents on the target machine."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does SRC require software or agents installed on the target server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. SRC operates completely out-of-band with zero host ingress. Because it captures video via HDMI-CSI and emulates keyboard and mouse input over USB-C OTG HID, no daemon, SSH access, or OS-level agent is required."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can SRC control BIOS/UEFI, OS recovery, and air-gapped machines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Because SRC operates at the physical HDMI and USB layer, it works before the operating system boots, during kernel panics or bootloader corruption, inside BIOS/UEFI menus, and on air-gapped systems."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do AI models connect to the SRC hardware appliance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SRC exposes 10 native tools over the Model Context Protocol (MCP), supporting both a local stdio MCP server and streamable HTTP RPC (such as get_system_state, take_screenshot, exec_target_command, type_text, press_key, mouse_click, and mouse_move) for OpenAI, Claude, and agent orchestration frameworks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How are root credentials and destructive actions protected?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "SRC incorporates a local Zero Trust security bridge inspired by NIST SP 800-207 so AI agents never receive direct root machine credentials. Destructive actions and power cuts require human-in-the-loop approval and generate ReAct audit traces, while target video and keystrokes are never mined or used for model training."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When does Batch 01 ship and what warranty is included?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Developer Batch 01 hardware pre-orders (Dev Kit, Hardware Pro, and Pro + Cloud Bundle) are scheduled to commence shipping in Q1 2027 with worldwide tracked shipping, a 12-month limited hardware warranty, a 14-day UK/EU return window for unopened hardware, and 100% refundable pre-order cancellation prior to dispatch."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script src="/cookie-consent.js" defer></script>
+
+  <!-- Matomo Tracking -->
+  <script>
+    var _paq = window._paq = window._paq || [];
+    _paq.push(['requireCookieConsent']);
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function() {
+      var u="//matomo.labxiii.org/";
+      _paq.push(['setTrackerUrl', u+'matomo.php']);
+      _paq.push(['setSiteId', '1']);
+      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+      g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+    })();
+    function updateMatomoConsent() {
+      try {
+        var raw = localStorage.getItem('labxiii_cookie_consent');
+        if (raw) {
+          var consent = JSON.parse(raw);
+          if (consent && consent.analytics) {
+            _paq.push(['rememberCookieConsentGiven']);
+            return;
+          }
+        }
+        _paq.push(['forgetCookieConsentGiven']);
+      } catch(e) {}
+    }
+    updateMatomoConsent();
+    window.addEventListener('labxiii_consent_updated', updateMatomoConsent);
+  </script>
+  <!-- End Matomo Tracking -->
+</head>
+<body class="font-sans bg-white text-[#0d0d0d] antialiased selection:bg-[#0d0d0d] selection:text-white">
+
+  <!-- OpenAI Minimal Top Bar -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center space-x-8">
+        <a href="/" class="flex items-center space-x-2.5">
+          <img src="/logo_white.svg" alt="LabXIII Logo" width="26" height="26" class="w-6 h-6 object-contain invert">
+          <span class="font-semibold tracking-tight text-[16px] text-[#0d0d0d]">LabXIII</span>
+        </a>
+
+        <nav class="hidden md:flex items-center space-x-6 text-[14px] font-medium text-[#5d5d5d]">
+          <a href="/#product" class="hover:text-[#0d0d0d] transition-colors">Appliance</a>
+          <a href="/#editions" class="hover:text-[#0d0d0d] transition-colors">Pricing</a>
+          <a href="/docs" class="text-[#0d0d0d] font-semibold">Docs</a>
+          <a href="/src-poster.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-[#0d0d0d] transition-colors">Research</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center space-x-2.5">
+        <a href="/" class="text-[14px] font-medium text-[#5d5d5d] hover:text-[#0d0d0d] transition-colors hidden sm:inline-block px-3 py-1.5">
+          ← Home
+        </a>
+        <a href="/login" class="btn-oai-primary px-4 py-2 text-[13px] inline-flex items-center space-x-1.5">
+          <span>AI Console</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6 py-16 space-y-14">
+    <div class="space-y-4">
+      <span class="inline-block px-3 py-1 rounded-full bg-[#f4f4f4] text-[12px] font-mono text-[#5d5d5d]">
+        TECHNICAL SPECIFICATION · OUT-OF-BAND AI KVM
+      </span>
+      <h1 class="text-3xl sm:text-5xl font-medium tracking-[-0.03em] text-[#0d0d0d]">
+        Semantic Remote Control (SRC) Technical Documentation
+      </h1>
+      <p class="text-[#5d5d5d] text-base sm:text-lg leading-relaxed">
+        Engineering overview of the LabXIII SRC hardware appliance, physical HDMI-CSI and USB-C OTG HID pipeline, Zero Trust security bridge, and native Model Context Protocol (MCP) tool interface.
+      </p>
+    </div>
+
+    <!-- Hardware Architecture -->
+    <section class="oai-card p-8 space-y-6 bg-[#f9f9f9]">
+      <div>
+        <span class="text-[11px] font-mono text-[#5d5d5d] uppercase tracking-wider">01 / HARDWARE PIPELINE</span>
+        <h2 class="text-2xl font-semibold text-[#0d0d0d] mt-1 tracking-tight">Out-of-Band Physical Appliance Architecture</h2>
+      </div>
+      <p class="text-[14px] text-[#5d5d5d] leading-relaxed">
+        SRC operates completely outside the target machine's operating system and network stack. By connecting directly to bare-metal video and USB ports, the appliance provides deterministic control during BIOS/UEFI configuration, bootloader failures, kernel panics, and air-gapped operations with zero host-side agents or daemons.
+      </p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 font-mono text-xs">
+        <div class="p-4 rounded-2xl bg-white border border-black/[0.08]">
+          <div class="text-[#5d5d5d] uppercase text-[10px]">Compute Core</div>
+          <div class="text-[#0d0d0d] font-semibold mt-1">Pre-flashed ARM64 SBC</div>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-black/[0.08]">
+          <div class="text-[#5d5d5d] uppercase text-[10px]">Video Capture</div>
+          <div class="text-[#0d0d0d] font-semibold mt-1">HDMI-CSI · 1080p @ 60 FPS</div>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-black/[0.08]">
+          <div class="text-[#5d5d5d] uppercase text-[10px]">Input Emulation</div>
+          <div class="text-[#0d0d0d] font-semibold mt-1">USB-C OTG HID (/dev/hidg0)</div>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-black/[0.08]">
+          <div class="text-[#5d5d5d] uppercase text-[10px]">Pro Edition Telemetry</div>
+          <div class="text-[#0d0d0d] font-semibold mt-1">Integrated OLED Display</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MCP Protocol Reference -->
+    <section class="oai-card p-8 space-y-6 bg-[#f9f9f9]">
+      <div>
+        <span class="text-[11px] font-mono text-[#5d5d5d] uppercase tracking-wider">02 / MODEL CONTEXT PROTOCOL</span>
+        <h2 class="text-2xl font-semibold text-[#0d0d0d] mt-1 tracking-tight">10-Tool Native MCP Gateway &amp; Local Stdio</h2>
+      </div>
+      <p class="text-[14px] text-[#5d5d5d] leading-relaxed">
+        SRC integrates directly into OpenAI, Claude, and agent orchestration pipelines via a local stdio MCP server (included on the Dev Kit and Pro hardware) as well as hosted streamable HTTP RPC routing (<code class="font-mono text-[#0d0d0d] bg-black/[0.05] px-1.5 py-0.5 rounded">POST https://src.xiii.me/mcp</code>) through the Cloud AI Console.
+      </p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-[13px]">
+        <div class="p-4 rounded-2xl bg-white border border-black/[0.08] space-y-1">
+          <div class="font-mono text-[#0d0d0d] font-semibold">get_system_state</div>
+          <p class="text-[#5d5d5d]">Inspects target IP link, active HDMI video signal status (e.g. 1080p_60hz_active), HID gadget readiness, and recommended operating mode.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-black/[0.08] space-y-1">
+          <div class="font-mono text-[#0d0d0d] font-semibold">take_screenshot</div>
+          <p class="text-[#5d5d5d]">Captures a full 1080p HDMI frame from the target machine for multimodal model perception.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-black/[0.08] space-y-1">
+          <div class="font-mono text-[#0d0d0d] font-semibold">exec_target_command</div>
+          <p class="text-[#5d5d5d]">Executes commands over the 2ms sub-OS USB-Ethernet bridge when headless SSH mode is available.</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-black/[0.08] space-y-1">
+          <div class="font-mono text-[#0d0d0d] font-semibold">type_text / press_key</div>
+          <p class="text-[#5d5d5d]">Sends genuine hardware USB HID keystrokes and key combinations (such as BIOS/UEFI entry keys).</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white border border-black/[0.08] space-y-1 md:col-span-2">
+          <div class="font-mono text-[#0d0d0d] font-semibold">mouse_click / mouse_move</div>
+          <p class="text-[#5d5d5d]">Delivers absolute normalized 0–1000 USB HID pointer movement and clicks across graphical OS and recovery UIs.</p>
+        </div>
+      </div>
+
+      <div class="code-terminal rounded-2xl overflow-hidden text-xs">
+        <div class="bg-black px-4 py-2.5 border-b border-white/10 text-neutral-400 font-mono">
+          Streamable HTTP MCP Request Example
+        </div>
+        <pre class="p-5 text-neutral-200 overflow-x-auto leading-relaxed">POST https://src.xiii.me/mcp
+{
+  "method": "tools/call",
+  "params": {
+    "name": "get_system_state",
+    "arguments": {}
+  }
+}</pre>
+      </div>
+    </section>
+
+    <!-- Security & Academic Supervision -->
+    <section class="oai-card p-8 space-y-4 bg-[#f9f9f9]">
+      <div>
+        <span class="text-[11px] font-mono text-[#5d5d5d] uppercase tracking-wider">03 / SECURITY &amp; GOVERNANCE</span>
+        <h2 class="text-2xl font-semibold text-[#0d0d0d] mt-1 tracking-tight">Zero Trust Isolation &amp; Academic Research</h2>
+      </div>
+      <p class="text-[14px] text-[#5d5d5d] leading-relaxed">
+        Engineered under formal academic and cybersecurity supervision (University of Roehampton), SRC uses a local credential proxy barrier inspired by NIST SP 800-207 guidelines so foundation models never receive direct root machine credentials. Destructive operations and power cuts require human-in-the-loop approval and generate ReAct action traces. All transport uses TLS 1.3, and target HDMI frames and keystrokes are never mined or used for model training.
+      </p>
+      <div class="pt-3 flex flex-wrap gap-3">
+        <a href="/src-poster.pdf" target="_blank" rel="noopener noreferrer" class="btn-oai-primary px-5 py-2.5 text-[13px]">
+          Download Research Poster (PDF)
+        </a>
+        <a href="https://github.com/Z23599848/src" target="_blank" rel="noopener noreferrer" class="btn-oai-secondary px-5 py-2.5 text-[13px]">
+          GitHub Architecture Repository
+        </a>
+        <a href="/#editions" class="btn-oai-secondary px-5 py-2.5 text-[13px]">
+          View Batch 01 Pricing
+        </a>
+      </div>
+    </section>
+
+    <!-- Technical & Commercial FAQ -->
+    <section id="faq" class="space-y-6 pt-4">
+      <div>
+        <span class="text-[11px] font-mono text-[#5d5d5d] uppercase tracking-wider">04 / FAQ</span>
+        <h2 class="text-2xl font-semibold text-[#0d0d0d] mt-1 tracking-tight">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="oai-card p-6 space-y-2">
+          <h3 class="text-[15px] font-semibold text-[#0d0d0d]">What is Semantic Remote Control (SRC)?</h3>
+          <p class="text-[13px] text-[#5d5d5d] leading-relaxed">Semantic Remote Control (SRC) is an out-of-band AI KVM hardware appliance engineered by Lab XIII Ltd. It plugs into a target computer's HDMI and USB ports to give authorized AI agents autonomous screen perception at 1080p 60 FPS and hardware keyboard/mouse actuation without installing agents on the target machine.</p>
+        </div>
+        <div class="oai-card p-6 space-y-2">
+          <h3 class="text-[15px] font-semibold text-[#0d0d0d]">Does SRC require software or agents installed on the target server?</h3>
+          <p class="text-[13px] text-[#5d5d5d] leading-relaxed">No. SRC operates completely out-of-band with zero host ingress. Because it captures video via HDMI-CSI and emulates keyboard and mouse input over USB-C OTG HID, no daemon, SSH access, or OS-level agent is required.</p>
+        </div>
+        <div class="oai-card p-6 space-y-2">
+          <h3 class="text-[15px] font-semibold text-[#0d0d0d]">Can SRC control BIOS/UEFI, OS recovery, and air-gapped machines?</h3>
+          <p class="text-[13px] text-[#5d5d5d] leading-relaxed">Yes. Because SRC operates at the physical HDMI and USB layer, it works before the operating system boots, during kernel panics or bootloader corruption, inside BIOS/UEFI menus, and on air-gapped systems.</p>
+        </div>
+        <div class="oai-card p-6 space-y-2">
+          <h3 class="text-[15px] font-semibold text-[#0d0d0d]">How do AI models connect to the SRC hardware appliance?</h3>
+          <p class="text-[13px] text-[#5d5d5d] leading-relaxed">SRC exposes 10 native tools over the Model Context Protocol (MCP), supporting both a local stdio MCP server and streamable HTTP RPC (such as get_system_state, take_screenshot, exec_target_command, type_text, press_key, mouse_click, and mouse_move) for OpenAI, Claude, and agent orchestration frameworks.</p>
+        </div>
+        <div class="oai-card p-6 space-y-2">
+          <h3 class="text-[15px] font-semibold text-[#0d0d0d]">How are root credentials and destructive actions protected?</h3>
+          <p class="text-[13px] text-[#5d5d5d] leading-relaxed">SRC incorporates a local Zero Trust security bridge inspired by NIST SP 800-207 so AI agents never receive direct root machine credentials. Destructive actions and power cuts require human-in-the-loop approval and generate ReAct audit traces, while target video and keystrokes are never mined or used for model training.</p>
+        </div>
+        <div class="oai-card p-6 space-y-2">
+          <h3 class="text-[15px] font-semibold text-[#0d0d0d]">When does Batch 01 ship and what warranty is included?</h3>
+          <p class="text-[13px] text-[#5d5d5d] leading-relaxed">Developer Batch 01 hardware pre-orders (Dev Kit, Hardware Pro, and Pro + Cloud Bundle) are scheduled to commence shipping in Q1 2027 with worldwide tracked shipping, a 12-month limited hardware warranty, a 14-day UK/EU return window for unopened hardware, and 100% refundable pre-order cancellation prior to dispatch.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-black/[0.08] bg-white py-10 px-6 text-[12px] text-[#5d5d5d]">
+    <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>&copy; 2026 Lab XIII Ltd. Registered in England &amp; Wales (CRN: 16523432).</div>
+      <div class="flex items-center space-x-6 text-[#0d0d0d]">
+        <a href="/" class="hover:text-[#5d5d5d] transition-colors">Home</a>
+        <a href="/privacy" class="hover:text-[#5d5d5d] transition-colors">Privacy</a>
+        <a href="/terms" class="hover:text-[#5d5d5d] transition-colors">Terms</a>
+        <a href="mailto:aliganji@labxiii.org" class="hover:text-[#5d5d5d] transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

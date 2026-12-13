@@ -1,182 +1,177 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth dark">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Semantic Remote Control (SRC) · LabXIII</title>
-  <meta name="description" content="AI-powered computer control, even before the OS boots. Granting foundation models autonomous eyes and hands via HDMI & USB without in-band software.">
+  <title>Semantic Remote Control (SRC) — Out-of-Band AI KVM | LabXIII</title>
+  <meta name="description" content="Out-of-band AI KVM hardware appliance for autonomous BIOS/UEFI, OS recovery &amp; air-gapped server control via HDMI, USB HID &amp; native MCP. Zero host agents.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://labxiii.org/">
-  
+
   <!-- Open Graph / LinkedIn / Facebook -->
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LabXIII">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:url" content="https://labxiii.org/">
-  <meta property="og:title" content="Semantic Remote Control (SRC) · LabXIII Ltd">
-  <meta property="og:description" content="AI-powered computer control, even before the OS boots. Granting foundation models autonomous eyes and hands via HDMI & USB without in-band software.">
-  <meta property="og:image" content="https://labxiii.org/src-hardware-device.png">
+  <meta property="og:title" content="Semantic Remote Control (SRC) — Out-of-Band AI KVM | LabXIII">
+  <meta property="og:description" content="Out-of-band AI KVM hardware appliance for autonomous BIOS/UEFI, OS recovery &amp; air-gapped server control via HDMI, USB HID &amp; native MCP. Zero host agents.">
+  <meta property="og:image" content="https://labxiii.org/og-src-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="LabXIII Semantic Remote Control (SRC) Out-of-Band AI KVM Hardware Appliance">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://labxiii.org/">
-  <meta name="twitter:title" content="Semantic Remote Control (SRC) · LabXIII Ltd">
-  <meta name="twitter:description" content="AI-powered computer control, even before the OS boots. Granting foundation models autonomous eyes and hands via HDMI & USB without in-band software.">
-  <meta name="twitter:image" content="https://labxiii.org/src-hardware-device.png">
+  <meta name="twitter:title" content="Semantic Remote Control (SRC) — Out-of-Band AI KVM | LabXIII">
+  <meta name="twitter:description" content="Out-of-band AI KVM hardware appliance for autonomous BIOS/UEFI, OS recovery &amp; air-gapped server control via HDMI, USB HID &amp; native MCP. Zero host agents.">
+  <meta name="twitter:image" content="https://labxiii.org/og-src-card.jpg">
 
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon-180x180.png">
-  
-  <!-- Geist & Geist Mono Google Fonts (Official Vercel Typography) -->
+  <link rel="preload" as="image" href="/src-hardware-device.webp" type="image/webp" fetchpriority="high">
+
+  <!-- Inter & Geist Mono Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap" rel="stylesheet">
-  
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Geist', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
-            mono: ['Geist Mono', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Compiled Tailwind CSS -->
+  <link rel="stylesheet" href="/styles.css?v=20261208">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://labxiii.org/#organization",
+        "name": "Lab XIII Ltd",
+        "alternateName": "LabXIII",
+        "url": "https://labxiii.org/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://labxiii.org/logo_white.png"
+        },
+        "email": "aliganji@labxiii.org",
+        "telephone": "+44 20 8187 9090",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Suite Ra01, 195-197 Wood Street",
+          "addressLocality": "London",
+          "postalCode": "E17 3NU",
+          "addressCountry": "GB"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+44 20 8187 9090",
+            "contactType": "customer service",
+            "areaServed": "GB"
           },
-          colors: {
-            geist: {
-              50: '#fafafa',
-              100: '#eaeaea',
-              200: '#999999',
-              300: '#888888',
-              400: '#666666',
-              500: '#444444',
-              600: '#333333',
-              700: '#222222',
-              800: '#111111',
-              900: '#0a0a0a',
-              950: '#000000',
+          {
+            "@type": "ContactPoint",
+            "telephone": "+1-361-428-1313",
+            "contactType": "customer service",
+            "areaServed": "US"
+          },
+          {
+            "@type": "ContactPoint",
+            "email": "compliance@labxiii.org",
+            "contactType": "legal compliance"
+          }
+        ],
+        "sameAs": [
+          "https://github.com/Z23599848/src"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://labxiii.org/#website",
+        "url": "https://labxiii.org/",
+        "name": "LabXIII — Semantic Remote Control (SRC)",
+        "publisher": {
+          "@id": "https://labxiii.org/#organization"
+        }
+      },
+      {
+        "@type": "Product",
+        "@id": "https://labxiii.org/#src-hardware",
+        "name": "Semantic Remote Control (SRC) Hardware Appliance",
+        "description": "Out-of-band physical AI KVM hardware appliance providing 1080p60 HDMI-CSI video capture, USB-C OTG HID keyboard and mouse emulation, and native Model Context Protocol (MCP) control without installing host software.",
+        "image": "https://labxiii.org/og-src-card.jpg",
+        "brand": {
+          "@type": "Brand",
+          "name": "LabXIII"
+        },
+        "manufacturer": {
+          "@id": "https://labxiii.org/#organization"
+        },
+        "category": "Out-of-Band KVM Hardware Appliance",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "SRC Dev Kit",
+            "url": "https://labxiii.org/#editions",
+            "priceCurrency": "GBP",
+            "price": "149",
+            "availability": "https://schema.org/PreOrder",
+            "itemCondition": "https://schema.org/NewCondition",
+            "seller": {
+              "@id": "https://labxiii.org/#organization"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "SRC Hardware Pro",
+            "url": "https://labxiii.org/#editions",
+            "priceCurrency": "GBP",
+            "price": "199",
+            "availability": "https://schema.org/PreOrder",
+            "itemCondition": "https://schema.org/NewCondition",
+            "seller": {
+              "@id": "https://labxiii.org/#organization"
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro + Cloud Bundle",
+            "url": "https://labxiii.org/#editions",
+            "priceCurrency": "GBP",
+            "price": "219",
+            "availability": "https://schema.org/PreOrder",
+            "itemCondition": "https://schema.org/NewCondition",
+            "seller": {
+              "@id": "https://labxiii.org/#organization"
             }
           }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://labxiii.org/#cloud-console",
+        "name": "LabXIII Cloud AI Console",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web",
+        "url": "https://labxiii.org/",
+        "publisher": {
+          "@id": "https://labxiii.org/#organization"
+        },
+        "offers": {
+          "@type": "Offer",
+          "name": "Cloud Console Subscription",
+          "priceCurrency": "GBP",
+          "price": "20",
+          "availability": "https://schema.org/InStock",
+          "url": "https://labxiii.org/#editions"
         }
       }
-    }
+    ]
+  }
   </script>
-  
-  <style>
-    :root {
-      color-scheme: dark;
-    }
-    body {
-      background-color: #000000;
-      color: #ededed;
-      font-family: 'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      overflow-x: hidden;
-      letter-spacing: -0.01em;
-    }
 
-    /* Vercel Ambient Conic / Radial Hero Glow */
-    .vercel-glow {
-      position: absolute;
-      top: -120px;
-      left: 50%;
-      transform: translateX(-50%);
-      width: 100%;
-      max-width: 1200px;
-      height: 650px;
-      background: radial-gradient(ellipse 70% 50% at 50% 10%, rgba(120, 119, 198, 0.16) 0%, rgba(255, 255, 255, 0.04) 40%, transparent 75%);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* Vercel Crisp Hairline 48px Grid */
-    .vercel-grid {
-      position: absolute;
-      inset: 0;
-      background-size: 48px 48px;
-      background-image: 
-        linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-      mask-image: radial-gradient(ellipse 70% 55% at 50% 12%, #000 20%, transparent 80%);
-      -webkit-mask-image: radial-gradient(ellipse 70% 55% at 50% 12%, #000 20%, transparent 80%);
-      pointer-events: none;
-      z-index: 0;
-    }
-
-    /* Vercel Signature Cards */
-    .vercel-card {
-      background: #0a0a0a;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      position: relative;
-      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .vercel-card:hover {
-      border-color: rgba(255, 255, 255, 0.18);
-      background: #0e0e0e;
-    }
-    .vercel-card::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      padding: 1px;
-      background: linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, transparent 60%);
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      pointer-events: none;
-    }
-
-    /* Vercel Display Gradient */
-    .vercel-title-gradient {
-      background: linear-gradient(180deg, #FFFFFF 0%, rgba(255, 255, 255, 0.65) 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    /* Vercel Buttons */
-    .btn-vercel-primary {
-      background: #ffffff;
-      color: #000000;
-      font-weight: 500;
-      border-radius: 9999px;
-      transition: all 0.2s ease;
-      box-shadow: 0 0 24px rgba(255, 255, 255, 0.16);
-    }
-    .btn-vercel-primary:hover {
-      background: #e6e6e6;
-      box-shadow: 0 0 36px rgba(255, 255, 255, 0.28);
-      transform: translateY(-1px);
-    }
-    .btn-vercel-secondary {
-      background: rgba(255, 255, 255, 0.035);
-      color: #ededed;
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 9999px;
-      transition: all 0.2s ease;
-      backdrop-filter: blur(8px);
-    }
-    .btn-vercel-secondary:hover {
-      background: rgba(255, 255, 255, 0.07);
-      border-color: rgba(255, 255, 255, 0.24);
-      color: #ffffff;
-      transform: translateY(-1px);
-    }
-
-    /* Device floating animation */
-    @keyframes vercelFloat {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
-    }
-    .animate-device-float {
-      animation: vercelFloat 7s ease-in-out infinite;
-    }
-
-    /* Code block styling */
-    .code-terminal {
-      background: #050505;
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      font-family: 'Geist Mono', monospace;
-    }
-  </style>
   <script src="/cookie-consent.js" defer></script>
 
   <!-- Matomo Tracking -->
@@ -209,587 +204,305 @@
     window.addEventListener('labxiii_consent_updated', updateMatomoConsent);
   </script>
   <!-- End Matomo Tracking -->
-
 </head>
-<body class="font-sans antialiased selection:bg-white selection:text-black">
+<body class="font-sans bg-white text-[#0d0d0d] antialiased selection:bg-[#0d0d0d] selection:text-white">
 
-  <!-- Vercel Ambient Lighting & Grid -->
-  <div class="fixed inset-0 pointer-events-none z-0">
-    <div class="vercel-glow"></div>
-    <div class="vercel-grid"></div>
-  </div>
-
-  <!-- Header / Navigation (Vercel Style) -->
-  <header class="sticky top-0 z-50 backdrop-blur-md bg-black/75 border-b border-white/[0.08] transition-all">
+  <!-- OpenAI Minimal Top Bar -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-      
-      <!-- Brand Logo (LabXIII Company Logo) -->
-      <a href="/" class="flex items-center space-x-3 group">
-        <img src="/logo_white.svg" alt="LabXIII Logo" class="w-8 h-8 object-contain transition-transform group-hover:scale-105">
-        <div class="flex items-center space-x-1.5">
-          <span class="font-semibold tracking-tight text-base text-white">LabXIII</span>
-          <span class="text-[10px] font-mono px-1.5 py-0.5 rounded border border-white/10 bg-white/[0.04] text-neutral-400">LTD</span>
-        </div>
-      </a>
-
-      <!-- Center Links -->
-      <nav class="hidden md:flex items-center space-x-1 text-[13px] font-medium text-neutral-400">
-        <a href="#product" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-white/[0.04] transition-colors">Appliance</a>
-        <a href="#investor-brief" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-white/[0.04] transition-colors">Commercial Brief</a>
-        <a href="#editions" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-white/[0.04] transition-colors">Pricing</a>
-        <a href="#mcp" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-white/[0.04] transition-colors">MCP Protocol</a>
-        <a href="#contact" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-white/[0.04] transition-colors">Contact</a>
-        <a href="/src-poster.pdf" target="_blank" class="px-3 py-1.5 rounded-md hover:text-white hover:bg-white/[0.04] transition-colors flex items-center space-x-1">
-          <span>Research Poster</span>
-          <svg class="w-3 h-3 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+      <div class="flex items-center space-x-8">
+        <a href="/" class="flex items-center space-x-2.5">
+          <img src="/logo_white.svg" alt="LabXIII Logo" width="26" height="26" class="w-6 h-6 object-contain invert">
+          <span class="font-semibold tracking-tight text-[16px] text-[#0d0d0d]">LabXIII</span>
         </a>
-      </nav>
 
-      <!-- Right Auth CTA Container -->
-      <div id="navAuthContainer" class="flex items-center space-x-3">
-        <a href="/login" class="text-[13px] font-medium text-neutral-400 hover:text-white transition-colors hidden sm:inline-block px-2">
-          Sign In
+        <nav class="hidden md:flex items-center space-x-6 text-[14px] font-medium text-[#5d5d5d]">
+          <a href="#product" class="hover:text-[#0d0d0d] transition-colors">Appliance</a>
+          <a href="#editions" class="hover:text-[#0d0d0d] transition-colors">Pricing</a>
+          <a href="/docs" class="hover:text-[#0d0d0d] transition-colors">Docs</a>
+          <a href="/src-poster.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-[#0d0d0d] transition-colors">Research</a>
+        </nav>
+      </div>
+
+      <div id="navAuthContainer" class="flex items-center space-x-2.5">
+        <a href="/login" class="text-[14px] font-medium text-[#0d0d0d] hover:text-[#5d5d5d] transition-colors hidden sm:inline-block px-3 py-1.5">
+          Log in
         </a>
-        <a href="/login" class="btn-vercel-primary px-4 py-1.5 text-[13px] font-medium flex items-center space-x-1.5">
+        <a href="#pilotFormSection" class="btn-oai-secondary px-4 py-2 text-[13px] hidden sm:inline-flex items-center">
+          Pilot
+        </a>
+        <a href="/login" class="btn-oai-primary px-4 py-2 text-[13px] inline-flex items-center space-x-1.5">
           <span>AI Console</span>
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          <span aria-hidden="true">↗</span>
         </a>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section (Vercel Exact Layout & Aesthetics) -->
-  <section class="relative z-10 pt-20 pb-16 md:pt-28 md:pb-24 px-6 max-w-7xl mx-auto text-center">
-    
-    <!-- Announcement Pill (Vercel Style) -->
-    <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/[0.035] text-xs font-medium text-neutral-300 mb-8 backdrop-blur hover:border-white/20 hover:bg-white/[0.06] transition-all cursor-default">
-      <span class="relative flex h-2 w-2">
-        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
-      </span>
-      <span>Semantic Remote Control (SRC)</span>
-      <span class="text-white/20">|</span>
-      <a href="#editions" class="text-white hover:underline flex items-center space-x-1 font-medium">
-        <span>Batch 01 Priority Access</span>
-        <svg class="w-3 h-3 text-neutral-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-      </a>
-    </div>
+  <main>
+    <!-- 1. Hero & Featured Hardware Visual Stage -->
+    <section id="product" class="pt-16 pb-12 sm:pt-24 sm:pb-16 px-6 max-w-5xl mx-auto text-center">
+      <h1 class="text-4xl sm:text-6xl md:text-[64px] font-medium tracking-[-0.035em] leading-[1.06] text-[#0d0d0d] max-w-3xl mx-auto">
+        Give AI physical control.
+      </h1>
 
-    <!-- Main Title (Vercel Bold Gradient Headline) -->
-    <h1 class="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-[-0.04em] vercel-title-gradient max-w-5xl mx-auto leading-[1.04]">
-      AI with hands and eyes in the physical world.
-    </h1>
-
-    <!-- Subtitle (Vercel Clean Muted Text) -->
-    <p class="mt-6 text-base sm:text-lg md:text-xl text-neutral-400 max-w-2xl mx-auto font-normal leading-relaxed">
-      <strong>Semantic Remote Control (SRC)</strong> gives approved AI agents autonomous eyes and hands via HDMI &amp; USB. Control BIOS/UEFI, recover crashed operating systems, and govern air-gapped servers—without installing agents on the target machine.
-    </p>
-
-    <!-- CTAs (Vercel Button Group) -->
-    <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
-      <a href="#editions" class="btn-vercel-primary w-full sm:w-auto px-7 py-3 text-sm flex items-center justify-center space-x-2 group cursor-pointer">
-        <span>Join Early Access (Batch 01)</span>
-        <span class="group-hover:translate-x-0.5 transition-transform">→</span>
-      </a>
-      <button onclick="document.getElementById('pilotFormSection').scrollIntoView({behavior: 'smooth'})" class="btn-vercel-secondary w-full sm:w-auto px-7 py-3 text-sm flex items-center justify-center space-x-2 cursor-pointer">
-        <span>Request Pilot Allocation</span>
-      </button>
-      <a href="/login" class="text-xs font-mono text-neutral-400 hover:text-white transition px-4 py-3 flex items-center justify-center space-x-1">
-        <span>AI Console Sign In</span>
-        <span class="text-neutral-500">→</span>
-      </a>
-    </div>
-
-    <!-- Centerpiece Hardware Showcase Section (Vercel Hero Product Stage) -->
-    <div id="product" class="mt-16 sm:mt-24 relative max-w-5xl mx-auto">
-      
-      <!-- Ambient Outer Flare -->
-      <div class="absolute -inset-1 rounded-3xl bg-gradient-to-r from-blue-500/15 via-purple-500/15 to-emerald-500/15 blur-3xl opacity-50"></div>
-      
-      <div class="relative vercel-card rounded-2xl sm:rounded-3xl p-6 sm:p-10 shadow-[0_24px_80px_rgba(0,0,0,0.9)] overflow-hidden">
-        
-        <!-- Pedestal / Device Centerpiece -->
-        <div class="p-4 sm:p-8 rounded-xl flex flex-col items-center">
-          
-          <!-- Badge -->
-          <div class="flex items-center space-x-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-neutral-300 text-xs font-mono mb-6">
-            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-            <span>EARLY ACCESS HARDWARE APPLIANCE • BATCH 01</span>
-          </div>
-
-          <!-- Product Photography -->
-          <div class="relative w-full max-w-2xl flex items-center justify-center animate-device-float my-4">
-            <img src="/src-hardware-device.png" alt="Semantic Remote Control (SRC) Hardware Enclosed Appliance" class="w-full max-h-[380px] object-contain filter drop-shadow-[0_20px_50px_rgba(0,0,0,0.9)] rounded-xl">
-          </div>
-
-          <!-- OLED Status Simulation Bar (Geist Mono) -->
-          <div class="mt-4 px-4 py-2 rounded-full bg-black/80 border border-white/10 font-mono text-xs flex flex-wrap items-center justify-center gap-4 text-neutral-300">
-            <span class="text-white font-medium">SRC v1.0 • AI LINK ACTIVE • 60 FPS</span>
-            <div class="flex items-center space-x-3 text-[11px] text-neutral-400">
-              <span class="flex items-center space-x-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>PWR</span></span>
-              <span class="flex items-center space-x-1"><span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span><span>AI BUS</span></span>
-              <span class="flex items-center space-x-1"><span class="w-1.5 h-1.5 rounded-full bg-purple-400"></span><span>KVM OTG</span></span>
-            </div>
-          </div>
-
-          <!-- Real-Time Hardware Telemetry Grid (Vercel Bento Tiles) -->
-          <div class="w-full max-w-3xl mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 text-left">
-            <div class="p-3.5 rounded-xl bg-white/[0.025] border border-white/[0.07] hover:border-white/[0.15] transition">
-              <span class="text-[10px] font-mono uppercase tracking-wider text-neutral-500">Video Ingestion</span>
-              <div class="text-sm font-semibold text-white mt-1 flex items-center space-x-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                <span>1080p @ 60 FPS</span>
-              </div>
-            </div>
-            <div class="p-3.5 rounded-xl bg-white/[0.025] border border-white/[0.07] hover:border-white/[0.15] transition">
-              <span class="text-[10px] font-mono uppercase tracking-wider text-neutral-500">Host Ingress</span>
-              <div class="text-sm font-semibold text-white mt-1 flex items-center space-x-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span>
-                <span>Zero (Agentless)</span>
-              </div>
-            </div>
-            <div class="p-3.5 rounded-xl bg-white/[0.025] border border-white/[0.07] hover:border-white/[0.15] transition">
-              <span class="text-[10px] font-mono uppercase tracking-wider text-neutral-500">Isolation</span>
-              <div class="text-sm font-semibold text-white mt-1 flex items-center space-x-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-purple-400"></span>
-                <span>Zero Trust</span>
-              </div>
-            </div>
-            <div class="p-3.5 rounded-xl bg-white/[0.025] border border-white/[0.07] hover:border-white/[0.15] transition">
-              <span class="text-[10px] font-mono uppercase tracking-wider text-neutral-500">MCP Protocol</span>
-              <div class="text-sm font-semibold text-white mt-1 flex items-center space-x-1.5">
-                <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
-                <span>Native 10-Tool RPC</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- Investor & Commercial Buyer Brief Section (Vercel Bento Grid) -->
-  <section id="investor-brief" class="py-24 px-6 max-w-7xl mx-auto border-t border-white/[0.08]">
-    <div class="text-center max-w-3xl mx-auto mb-16">
-      <span class="px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono uppercase tracking-widest text-neutral-400">
-        Commercial Buyer &amp; Investor Brief
-      </span>
-      <h2 class="mt-4 text-3xl sm:text-5xl font-bold text-white tracking-[-0.03em]">Why Invest. What You Are Buying.</h2>
-      <p class="mt-4 text-neutral-400 text-base sm:text-lg leading-relaxed">
-        Traditional automation breaks precisely when recovery is needed most. Semantic Remote Control (SRC) transforms bare-metal resilience into an autonomous, software-isolated physical AI appliance.
-      </p>
-    </div>
-
-    <!-- 3 Core Pillars (Vercel Bento Grid Style) -->
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-      
-      <!-- Pillar 1 -->
-      <div class="vercel-card rounded-2xl p-8 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-mono text-neutral-500 uppercase tracking-wider">01 / THE UNADDRESSED PROBLEM</span>
-          <h3 class="text-xl font-semibold text-white mt-2 mb-3 tracking-tight">The In-Band Automation Failure Mode</h3>
-          <p class="text-neutral-400 text-sm leading-relaxed">
-            Modern IT administration relies entirely on software-level management agents (SSH, RDP, Ansible, cloud APIs). When network settings break, kernel panics occur, or bootloaders corrupt, in-band access collapses instantly. Datacenters endure catastrophic downtime while waiting for physical "remote hands" technician dispatches.
-          </p>
-        </div>
-        <div class="mt-8 pt-4 border-t border-white/[0.08] grid grid-cols-2 gap-4">
-          <div>
-            <div class="text-2xl font-bold text-white font-mono">$9,000+</div>
-            <div class="text-[11px] text-neutral-500 mt-0.5">Avg Cost / Min Downtime</div>
-          </div>
-          <div>
-            <div class="text-2xl font-bold text-neutral-400 font-mono">0%</div>
-            <div class="text-[11px] text-neutral-500 mt-0.5">Reach During OS Panic</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Pillar 2 (Featured Card) -->
-      <div class="vercel-card rounded-2xl p-8 flex flex-col justify-between border-white/20">
-        <div>
-          <span class="text-[11px] font-mono text-white uppercase tracking-wider">02 / WHAT YOU ARE BUYING</span>
-          <h3 class="text-xl font-semibold text-white mt-2 mb-3 tracking-tight">Physical-Layer AI Operator Appliance</h3>
-          <p class="text-neutral-400 text-sm leading-relaxed">
-            The SRC appliance acts as a synthetic human operator standing directly at the server rack with a screen and keyboard. Plugs into bare-metal HDMI and USB to deliver real-time visual inspection, keyboard and mouse actuation, and controlled power cycling. Powered by native <strong>Model Context Protocol (MCP)</strong>.
-          </p>
-        </div>
-        <div class="mt-8 pt-4 border-t border-white/[0.08] grid grid-cols-2 gap-4">
-          <div>
-            <div class="text-2xl font-bold text-white font-mono">Zero Ingress</div>
-            <div class="text-[11px] text-neutral-500 mt-0.5">No Host Daemon Needed</div>
-          </div>
-          <div>
-            <div class="text-2xl font-bold text-white font-mono">1080p60</div>
-            <div class="text-[11px] text-neutral-500 mt-0.5">Hardware HDMI CSI-2</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Pillar 3 -->
-      <div class="vercel-card rounded-2xl p-8 flex flex-col justify-between">
-        <div>
-          <span class="text-[11px] font-mono text-neutral-500 uppercase tracking-wider">03 / SECURITY DEFENSIBILITY</span>
-          <h3 class="text-xl font-semibold text-white mt-2 mb-3 tracking-tight">Least Privilege &amp; Governance by Design</h3>
-          <p class="text-neutral-400 text-sm leading-relaxed">
-            Engineered under formal academic and cybersecurity supervision (University of Roehampton). Incorporates a local security bridge ensuring the AI agent never has direct access to root machine credentials. Catastrophic power cuts and destructive actions require human-in-the-loop approval and cryptographically verifiable audit logs.
-          </p>
-        </div>
-        <div class="mt-8 pt-4 border-t border-white/[0.08] grid grid-cols-2 gap-4">
-          <div>
-            <div class="text-2xl font-bold text-white font-mono">100% Isolated</div>
-            <div class="text-[11px] text-neutral-500 mt-0.5">Credential Proxy Barrier</div>
-          </div>
-          <div>
-            <div class="text-2xl font-bold text-white font-mono">Audit Ready</div>
-            <div class="text-[11px] text-neutral-500 mt-0.5">ReAct Action Traces</div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Commercial Product Editions (Vercel Pricing Grid Style) -->
-  <section id="editions" class="py-24 px-6 max-w-7xl mx-auto border-t border-white/[0.08]">
-    <div class="text-center max-w-3xl mx-auto mb-16">
-      <span class="px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono uppercase tracking-widest text-neutral-400">
-        Hardware &amp; Cloud Pricing
-      </span>
-      <h2 class="mt-4 text-3xl sm:text-5xl font-bold text-white tracking-[-0.03em]">Order Hardware &amp; Subscriptions</h2>
-      <p class="mt-4 text-neutral-400 text-base sm:text-lg">Batch 01 Production: Shipping Worldwide · Secure Checkout via Stripe</p>
-    </div>
-
-    <!-- 4 Pricing Options Grid (Vercel Pricing Hierarchy) -->
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-      
-      <!-- Option 1: Cloud Subscription -->
-      <div class="vercel-card rounded-2xl p-6 flex flex-col justify-between relative">
-        <div class="absolute -top-3 right-5 px-2.5 py-0.5 rounded-full bg-white/10 text-neutral-300 text-[10px] font-mono font-bold tracking-wider uppercase">
-          Cloud Platform
-        </div>
-        <div>
-          <span class="text-xs font-mono text-neutral-400">Software Access</span>
-          <div class="flex items-baseline space-x-1 mt-2">
-            <h3 class="text-4xl font-bold text-white tracking-tight">£20</h3>
-            <span class="text-neutral-400 text-xs font-mono">/ mo</span>
-          </div>
-          <p class="text-neutral-400 text-xs mt-3 leading-relaxed">Full autonomous cloud AI Console access with remote physical KVM hardware bridge control.</p>
-          <ul class="mt-6 space-y-2.5 text-xs text-neutral-300 font-mono">
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>GPT-4o &amp; Claude AI Console</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>10 live hardware MCP tools</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>Remote out-of-band control</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>Cancel anytime via Stripe</span></li>
-          </ul>
-        </div>
-        <div class="mt-6 pt-4 border-t border-white/[0.08]">
-          <button onclick="startCheckout('subscription')" class="btn-vercel-secondary w-full py-2.5 text-xs font-medium flex items-center justify-center space-x-1.5 cursor-pointer">
-            <span>Subscribe — £20/mo →</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Option 2: Hardware Dev Kit -->
-      <div class="vercel-card rounded-2xl p-6 flex flex-col justify-between relative">
-        <div class="absolute -top-3 right-5 px-2.5 py-0.5 rounded-full bg-white/10 text-neutral-300 text-[10px] font-mono font-bold tracking-wider uppercase">
-          Dev Kit
-        </div>
-        <div>
-          <span class="text-xs font-mono text-neutral-400">Physical Appliance</span>
-          <div class="flex items-baseline space-x-1 mt-2">
-            <h3 class="text-4xl font-bold text-white tracking-tight">£149</h3>
-            <span class="text-neutral-400 text-xs font-mono">one-time</span>
-          </div>
-          <p class="text-neutral-400 text-xs mt-3 leading-relaxed">Standalone turnkey hardware bridge device for engineers, researchers, and automated testbeds.</p>
-          <ul class="mt-6 space-y-2.5 text-xs text-neutral-300 font-mono">
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>Pre-flashed ARM64 SBC Core</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>HDMI-CSI video capture module</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>USB-C OTG HID emulation</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>Native local stdio MCP server</span></li>
-          </ul>
-        </div>
-        <div class="mt-6 pt-4 border-t border-white/[0.08]">
-          <button onclick="startCheckout('dev_kit')" class="btn-vercel-secondary w-full py-2.5 text-xs font-medium flex items-center justify-center space-x-1.5 cursor-pointer">
-            <span>Order Dev Kit — £149 →</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Option 3: Hardware Pro Edition -->
-      <div class="vercel-card rounded-2xl p-6 flex flex-col justify-between relative">
-        <div class="absolute -top-3 right-5 px-2.5 py-0.5 rounded-full bg-white/10 text-neutral-300 text-[10px] font-mono font-bold tracking-wider uppercase">
-          Hardware Pro
-        </div>
-        <div>
-          <span class="text-xs font-mono text-neutral-400">Standard Retail</span>
-          <div class="flex items-baseline space-x-1 mt-2">
-            <h3 class="text-4xl font-bold text-white tracking-tight">£199</h3>
-            <span class="text-neutral-400 text-xs font-mono">one-time</span>
-          </div>
-          <p class="text-neutral-400 text-xs mt-3 leading-relaxed">Complete hardware appliance with live OLED display, premium cables, and 1-year replacement warranty.</p>
-          <ul class="mt-6 space-y-2.5 text-xs text-neutral-300 font-mono">
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>All Dev Kit features included</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>Integrated OLED telemetry display</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>Braided silicone cable bundle</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>1-Year hardware warranty</span></li>
-          </ul>
-        </div>
-        <div class="mt-6 pt-4 border-t border-white/[0.08]">
-          <button onclick="startCheckout('pro')" class="btn-vercel-secondary w-full py-2.5 text-xs font-medium flex items-center justify-center space-x-1.5 cursor-pointer">
-            <span>Order Pro — £199 →</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Option 4: Ultimate Bundle (Featured Vercel Card) -->
-      <div class="vercel-card rounded-2xl p-6 flex flex-col justify-between relative border-white/30 shadow-[0_0_40px_rgba(255,255,255,0.06)] bg-[#0d0d0d]">
-        <div class="absolute -top-3 right-5 px-2.5 py-0.5 rounded-full bg-white text-black text-[10px] font-mono font-bold tracking-wider uppercase shadow-md">
-          Save £40 · Best Value
-        </div>
-        <div>
-          <span class="text-xs font-mono text-white font-medium">Hardware + Cloud Bundle</span>
-          <div class="flex items-baseline space-x-1 mt-2">
-            <h3 class="text-4xl font-bold text-white tracking-tight">£219</h3>
-            <span class="text-neutral-400 text-xs font-mono">one-time</span>
-          </div>
-          <p class="text-neutral-400 text-xs mt-3 leading-relaxed">Physical SRC Pro Appliance PLUS 3 Months prepaid companion access to the Cloud AI Console.</p>
-          <ul class="mt-6 space-y-2.5 text-xs text-neutral-300 font-mono">
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>SRC Hardware Appliance (Pro)</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>3 Months AI Console Access</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>Worldwide Tracked Shipping</span></li>
-            <li class="flex items-center space-x-2"><svg class="w-3.5 h-3.5 text-white shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"></path></svg><span>Instant Console Account Onboarding</span></li>
-          </ul>
-        </div>
-        <div class="mt-6 pt-4 border-t border-white/[0.08]">
-          <button onclick="startCheckout('bundle')" class="btn-vercel-primary w-full py-2.5 text-xs font-medium flex items-center justify-center space-x-1.5 cursor-pointer">
-            <span>Order Bundle — £219 →</span>
-          </button>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Academic Research & Poster Banner (Vercel Style) -->
-  <section class="py-12 px-6 max-w-7xl mx-auto">
-    <div class="vercel-card rounded-2xl p-8 sm:p-10 flex flex-col lg:flex-row items-center justify-between gap-6">
-      <div class="max-w-2xl">
-        <span class="px-2.5 py-1 rounded bg-white/[0.05] border border-white/10 text-[11px] font-mono text-neutral-300">ACADEMIC RESEARCH &amp; VERIFICATION · UNIVERSITY OF ROEHAMPTON</span>
-        <h3 class="text-2xl font-bold text-white mt-3 tracking-tight">Official Final Year Project Research Poster</h3>
-        <p class="text-neutral-400 text-sm mt-2 leading-relaxed">
-          Review the formal engineering architecture, defense-in-depth security model, planned recovery scenarios, and IEEE literature backing the Semantic Remote Control (SRC).
-        </p>
-      </div>
-      <div class="flex flex-col sm:flex-row gap-3 w-full lg:w-auto">
-        <a href="/src-poster.pdf" target="_blank" class="btn-vercel-primary px-6 py-3 text-sm flex items-center justify-center space-x-2">
-          <span>📄 Download Poster (PDF)</span>
-        </a>
-        <a href="https://github.com/Z23599848/src" target="_blank" rel="noopener noreferrer" class="btn-vercel-secondary px-6 py-3 text-sm flex items-center justify-center space-x-2">
-          <span>GitHub Architecture</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Model Context Protocol Section (Vercel Developer Tooling Style) -->
-  <section id="mcp" class="py-20 px-6 max-w-7xl mx-auto border-t border-white/[0.08]">
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-      
-      <div>
-        <span class="px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-xs font-mono uppercase tracking-widest text-neutral-400">
-          Native MCP Tooling
-        </span>
-        <h2 class="mt-4 text-3xl sm:text-4xl font-bold text-white tracking-[-0.03em]">Structured tool calling over streamable HTTP.</h2>
-        <p class="mt-4 text-neutral-400 text-base leading-relaxed">
-          The SRC appliance integrates directly into OpenAI, Claude, and agent orchestration frameworks via the official Model Context Protocol. The model perceives screen frames and actuates hardware with structured arguments.
-        </p>
-
-        <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3 font-mono text-xs">
-          <div class="p-3.5 rounded-xl bg-white/[0.025] border border-white/[0.08]">
-            <span class="text-white font-semibold">take_screenshot</span>
-            <p class="text-[11px] text-neutral-400 mt-1 font-sans">Full 1080p frame perceptual capture.</p>
-          </div>
-          <div class="p-3.5 rounded-xl bg-white/[0.025] border border-white/[0.08]">
-            <span class="text-white font-semibold">exec_target_command</span>
-            <p class="text-[11px] text-neutral-400 mt-1 font-sans">2ms sub-OS headless USB bridge.</p>
-          </div>
-          <div class="p-3.5 rounded-xl bg-white/[0.025] border border-white/[0.08]">
-            <span class="text-white font-semibold">type_text / press_key</span>
-            <p class="text-[11px] text-neutral-400 mt-1 font-sans">Genuine hardware USB keyboard typing.</p>
-          </div>
-          <div class="p-3.5 rounded-xl bg-white/[0.025] border border-white/[0.08]">
-            <span class="text-white font-semibold">mouse_click / mouse_move</span>
-            <p class="text-[11px] text-neutral-400 mt-1 font-sans">Absolute normalized 0-1000 mouse tracking.</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Code Terminal Preview (Vercel Terminal Aesthetic) -->
-      <div class="code-terminal rounded-2xl overflow-hidden shadow-2xl text-xs">
-        <div class="bg-black/60 px-4 py-3 border-b border-white/[0.08] flex items-center justify-between">
-          <div class="flex items-center space-x-2">
-            <div class="w-3 h-3 rounded-full bg-white/20"></div>
-            <div class="w-3 h-3 rounded-full bg-white/20"></div>
-            <div class="w-3 h-3 rounded-full bg-white/20"></div>
-            <span class="text-neutral-400 text-[11px] font-mono ml-2">mcp-session-live.json</span>
-          </div>
-          <button onclick="navigator.clipboard.writeText(document.getElementById('codeBlock').innerText); alert('Copied JSON payload to clipboard!');" class="text-neutral-500 hover:text-white transition text-[11px] font-mono">
-            Copy
-          </button>
-        </div>
-        <div id="codeBlock" class="p-6 text-neutral-300 space-y-2 overflow-x-auto leading-relaxed">
-          <p class="text-neutral-500">// AI Model initiates physical target perception</p>
-          <p><span class="text-neutral-400 font-semibold">POST</span> <span class="text-neutral-200">https://src.xiii.me/mcp</span></p>
-          <pre class="text-neutral-300">{
-  <span class="text-neutral-400">"method"</span>: <span class="text-neutral-200">"tools/call"</span>,
-  <span class="text-neutral-400">"params"</span>: {
-    <span class="text-neutral-400">"name"</span>: <span class="text-neutral-200">"get_system_state"</span>,
-    <span class="text-neutral-400">"arguments"</span>: {}
-  }
-}
-
-<span class="text-neutral-500">// Response returned in 12ms</span>
-{
-  <span class="text-neutral-400">"target_ip"</span>: <span class="text-neutral-200">"172.30.30.2"</span>,
-  <span class="text-neutral-400">"video_signal"</span>: <span class="text-emerald-400">"1080p_60hz_active"</span>,
-  <span class="text-neutral-400">"hid_device"</span>: <span class="text-emerald-400">"/dev/hidg0_ready"</span>,
-  <span class="text-neutral-400">"recommended_mode"</span>: <span class="text-neutral-200">"headless_ssh"</span>
-}</pre>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Pre-Order Reservation & Pilot Form (Vercel Style) -->
-  <section id="pilotFormSection" class="py-24 px-6 max-w-5xl mx-auto text-center border-t border-white/[0.08]">
-    <div class="relative vercel-card rounded-3xl p-10 sm:p-16 overflow-hidden shadow-2xl">
-      <div class="absolute -right-20 -top-20 w-64 h-64 bg-white/[0.03] rounded-full blur-3xl pointer-events-none"></div>
-      
-      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-white/[0.04] border border-white/10 text-neutral-300 text-xs font-mono mb-4">
-        <span>DEVELOPER BATCH 01 · PILOT ENROLMENT</span>
-      </div>
-      <h2 class="text-3xl sm:text-5xl font-bold text-white tracking-[-0.03em]">Equip your AI with physical control.</h2>
-      <p class="mt-4 text-neutral-400 text-base sm:text-lg max-w-2xl mx-auto">
-        Join the Early Access Developer Batch or request an enterprise pilot evaluation. No account required to submit your technical requirements.
+      <p class="mt-5 text-base sm:text-[18px] text-[#5d5d5d] max-w-xl mx-auto leading-relaxed font-normal">
+        Semantic Remote Control (SRC) is an out-of-band AI KVM appliance—controlling BIOS/UEFI, OS recovery, and air-gapped servers over HDMI, USB, and MCP with zero host agents.
       </p>
 
-      <form class="mt-8 max-w-md mx-auto flex flex-col sm:flex-row gap-2.5" onsubmit="event.preventDefault(); alert('Thank you! Your Pilot & Batch 01 allocation inquiry has been submitted directly to LabXIII Ltd. Our engineering team will follow up via your email.');">
-        <input type="email" required placeholder="Enter corporate / lab email" class="flex-grow px-5 py-3 rounded-full bg-black border border-white/15 text-white placeholder-neutral-500 text-sm focus:outline-none focus:border-white transition">
-        <button type="submit" class="btn-vercel-primary px-7 py-3 text-sm cursor-pointer shrink-0">
-          Request Pilot
+      <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="#editions" class="btn-oai-primary w-full sm:w-auto px-6 py-3 text-[14px] inline-flex items-center justify-center">
+          Order Batch 01
+        </a>
+        <a href="/docs" class="btn-oai-secondary w-full sm:w-auto px-6 py-3 text-[14px] inline-flex items-center justify-center">
+          Technical Docs
+        </a>
+      </div>
+
+      <div class="mt-6 flex flex-wrap items-center justify-center gap-2">
+        <span class="oai-chip">BIOS &amp; UEFI</span>
+        <span class="oai-chip">1080p60 HDMI</span>
+        <span class="oai-chip">USB-C HID</span>
+        <span class="oai-chip">Native MCP</span>
+        <span class="oai-chip">Zero Host Agents</span>
+      </div>
+
+      <!-- Studio Hardware Stage -->
+      <div class="mt-12 sm:mt-16 oai-media-stage p-6 sm:p-10 text-[#0d0d0d] relative overflow-hidden text-left">
+        <div class="flex items-center justify-between text-xs font-medium">
+          <span class="text-[#0d0d0d]">LabXIII</span>
+          <span class="text-[#5d5d5d] font-mono">SRC · Batch 01</span>
+        </div>
+
+        <div class="my-4 sm:my-8 flex items-center justify-center animate-device-float">
+          <picture>
+            <source srcset="/src-hardware-device.webp" type="image/webp">
+            <img src="/src-hardware-device-opt.png" alt="LabXIII Semantic Remote Control (SRC) Out-of-Band AI KVM Hardware Appliance" width="1200" height="900" fetchpriority="high" decoding="async" style="-webkit-mask-image: radial-gradient(ellipse 82% 82% at 50% 50%, #000 65%, transparent 100%); mask-image: radial-gradient(ellipse 82% 82% at 50% 50%, #000 65%, transparent 100%);" class="w-full max-w-xl max-h-[380px] object-contain">
+          </picture>
+        </div>
+
+        <div class="pt-4 border-t border-black/[0.08] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-[#5d5d5d]">
+          <span>Out-of-Band Physical AI Appliance · ARM64 + HDMI-CSI + USB-C OTG</span>
+          <span class="font-mono text-[#0d0d0d]">Ships Q1 2027</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Minimal 3-Column Editorial Highlights -->
+    <section class="py-16 sm:py-20 px-6 max-w-5xl mx-auto border-b border-black/[0.08]">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div class="space-y-2.5">
+          <h2 class="text-[17px] font-semibold text-[#0d0d0d] tracking-tight">Pre-OS &amp; Air-Gapped</h2>
+          <p class="text-[14px] text-[#5d5d5d] leading-relaxed">
+            Operates at the physical HDMI and USB layer—works before the OS boots, through kernel panics, and on air-gapped servers.
+          </p>
+        </div>
+
+        <div class="space-y-2.5">
+          <h2 class="text-[17px] font-semibold text-[#0d0d0d] tracking-tight">Native MCP Protocol</h2>
+          <p class="text-[14px] text-[#5d5d5d] leading-relaxed">
+            10 hardware tools over local stdio and streamable HTTP for OpenAI, Claude, and agent orchestration frameworks.
+          </p>
+          <a href="/docs" class="inline-block text-[13px] font-medium text-[#0d0d0d] hover:text-[#5d5d5d] transition-colors pt-1">
+            Read MCP spec →
+          </a>
+        </div>
+
+        <div class="space-y-2.5">
+          <h2 class="text-[17px] font-semibold text-[#0d0d0d] tracking-tight">Zero Trust Governance</h2>
+          <p class="text-[14px] text-[#5d5d5d] leading-relaxed">
+            Local credential proxy inspired by NIST SP 800-207, human-in-the-loop approvals, and verifiable ReAct audit traces.
+          </p>
+          <a href="/src-poster.pdf" target="_blank" rel="noopener noreferrer" class="inline-block text-[13px] font-medium text-[#0d0d0d] hover:text-[#5d5d5d] transition-colors pt-1">
+            Research poster (PDF) →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Minimal Pricing (Batch 01 Editions) -->
+    <section id="editions" class="py-20 px-6 max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl sm:text-4xl font-medium tracking-[-0.03em] text-[#0d0d0d]">Batch 01 Editions</h2>
+        <p class="mt-3 text-[15px] text-[#5d5d5d]">Shipping Q1 2027 · Worldwide tracked shipping via Stripe.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- Cloud Console -->
+        <div class="oai-card p-6 flex flex-col justify-between">
+          <div>
+            <h3 class="text-[15px] font-semibold text-[#0d0d0d]">Cloud Console</h3>
+            <div class="mt-3 flex items-baseline space-x-1">
+              <div class="text-3xl font-semibold text-[#0d0d0d] tracking-tight">£20</div>
+              <span class="text-xs text-[#5d5d5d]">/mo</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-[13px] text-[#5d5d5d]">
+              <li>GPT-4o &amp; Claude console</li>
+              <li>10 live hardware MCP tools</li>
+              <li>Cancel anytime via Stripe</li>
+            </ul>
+          </div>
+          <div class="mt-8">
+            <button onclick="startCheckout('subscription')" class="btn-oai-secondary w-full py-2.5 text-[13px] cursor-pointer">
+              Subscribe
+            </button>
+          </div>
+        </div>
+
+        <!-- SRC Dev Kit -->
+        <div class="oai-card p-6 flex flex-col justify-between">
+          <div>
+            <h3 class="text-[15px] font-semibold text-[#0d0d0d]">SRC Dev Kit</h3>
+            <div class="mt-3 flex items-baseline space-x-1">
+              <div class="text-3xl font-semibold text-[#0d0d0d] tracking-tight">£149</div>
+              <span class="text-xs text-[#5d5d5d]">one-time</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-[13px] text-[#5d5d5d]">
+              <li>ARM64 SBC + HDMI-CSI</li>
+              <li>USB-C OTG HID emulation</li>
+              <li>Local stdio MCP server</li>
+            </ul>
+          </div>
+          <div class="mt-8">
+            <button onclick="startCheckout('dev_kit')" class="btn-oai-secondary w-full py-2.5 text-[13px] cursor-pointer">
+              Order Dev Kit
+            </button>
+          </div>
+        </div>
+
+        <!-- SRC Hardware Pro -->
+        <div class="oai-card p-6 flex flex-col justify-between">
+          <div>
+            <h3 class="text-[15px] font-semibold text-[#0d0d0d]">SRC Hardware Pro</h3>
+            <div class="mt-3 flex items-baseline space-x-1">
+              <div class="text-3xl font-semibold text-[#0d0d0d] tracking-tight">£199</div>
+              <span class="text-xs text-[#5d5d5d]">one-time</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-[13px] text-[#5d5d5d]">
+              <li>All Dev Kit capabilities</li>
+              <li>OLED telemetry + cables</li>
+              <li>1-year hardware warranty</li>
+            </ul>
+          </div>
+          <div class="mt-8">
+            <button onclick="startCheckout('pro')" class="btn-oai-secondary w-full py-2.5 text-[13px] cursor-pointer">
+              Order Pro
+            </button>
+          </div>
+        </div>
+
+        <!-- Pro + Cloud Bundle -->
+        <div class="oai-card p-6 flex flex-col justify-between bg-[#f9f9f9] border-black/20 relative">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="text-[15px] font-semibold text-[#0d0d0d]">Pro + Cloud Bundle</h3>
+            <span class="px-2.5 py-0.5 rounded-full bg-[#0d0d0d] text-white text-[10px] font-medium">Save £40</span>
+          </div>
+          <div>
+            <div class="mt-3 flex items-baseline space-x-1">
+              <div class="text-3xl font-semibold text-[#0d0d0d] tracking-tight">£219</div>
+              <span class="text-xs text-[#5d5d5d]">one-time</span>
+            </div>
+            <ul class="mt-6 space-y-2.5 text-[13px] text-[#5d5d5d]">
+              <li>SRC Hardware Pro appliance</li>
+              <li>3 months Cloud AI Console</li>
+              <li>Worldwide tracked shipping</li>
+            </ul>
+          </div>
+          <div class="mt-8">
+            <button onclick="startCheckout('bundle')" class="btn-oai-primary w-full py-2.5 text-[13px] cursor-pointer">
+              Order Bundle
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. OpenAI Prompt-Bar Pilot Allocation -->
+    <section id="pilotFormSection" class="py-16 sm:py-24 px-6 max-w-3xl mx-auto text-center">
+      <h2 class="text-2xl sm:text-4xl font-medium tracking-[-0.03em] text-[#0d0d0d]">
+        Request pilot allocation.
+      </h2>
+      <p class="mt-2.5 text-[14px] text-[#5d5d5d]">
+        Early Access Batch 01 &amp; enterprise evaluations.
+      </p>
+
+      <form class="oai-prompt-bar mt-8 max-w-lg mx-auto p-2 pl-5 flex items-center gap-2" onsubmit="event.preventDefault(); alert('Thank you! Your Pilot & Batch 01 allocation inquiry has been submitted directly to LabXIII Ltd. Our engineering team will follow up via your email.');">
+        <input type="email" required aria-label="Corporate or lab email" placeholder="Enter corporate or lab email" class="w-full bg-transparent text-[14px] text-[#0d0d0d] placeholder-[#8f8f8f] focus:outline-none">
+        <button type="submit" aria-label="Submit pilot request" class="w-10 h-10 rounded-full bg-[#0d0d0d] hover:bg-[#2b2b2b] text-white flex items-center justify-center shrink-0 transition-colors cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6l6 6-6 6"/></svg>
         </button>
       </form>
+    </section>
+  </main>
 
-      <div class="mt-6 text-xs text-neutral-500 font-mono">
-        Alpha Batch 01 dispatching Q1 2027 · Designed &amp; Engineered by LabXIII Ltd
-      </div>
-    </div>
-  </section>
-
-  <!-- Executive Corporate Footer (Vercel Home Clean Layout) -->
-  <footer id="contact" class="border-t border-white/[0.08] bg-black py-16 px-6 relative z-10">
-    <div class="max-w-7xl mx-auto">
-      
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/[0.08]">
-        
-        <!-- Col 1: Brand & Bio -->
-        <div class="lg:col-span-2 space-y-4">
-          <div class="flex items-center space-x-3">
-            <img src="/logo_white.svg" alt="LabXIII Logo" class="w-8 h-8 object-contain">
-            <span class="font-semibold tracking-tight text-lg text-white">LabXIII <span class="text-neutral-500 font-mono text-xs">LTD</span></span>
-          </div>
-          <p class="text-xs text-neutral-400 max-w-sm leading-relaxed">
-            Pioneering physical foundation model interaction through out-of-band hardware appliances. Granting artificial intelligence autonomous eyes, hands, and governance over real-world operating systems.
-          </p>
-          <div class="text-[11px] font-mono text-neutral-500 pt-2 space-y-1">
-            <div>Company No: <strong class="text-neutral-300">16523432</strong> (England &amp; Wales)</div>
-            <div>Registered Office: Suite Ra01, 195-197 Wood Street, London, E17 3NU, UK</div>
-          </div>
-        </div>
-
-        <!-- Col 2: Appliance & Platform -->
+  <!-- Minimal OpenAI Footer -->
+  <footer id="contact" class="border-t border-black/[0.08] bg-white py-14 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 pb-12">
         <div class="space-y-3">
-          <h4 class="text-[11px] font-mono uppercase tracking-wider text-neutral-400 font-semibold">Appliance</h4>
-          <ul class="space-y-2 text-xs text-neutral-400">
-            <li><a href="#product" class="hover:text-white transition">Hardware Architecture</a></li>
-            <li><a href="#editions" class="hover:text-white transition">Developer Batch 01</a></li>
-            <li><a href="#mcp" class="hover:text-white transition">Model Context Protocol</a></li>
-            <li><a href="/src-poster.pdf" target="_blank" class="hover:text-white transition flex items-center space-x-1"><span>Research Poster (PDF)</span><svg class="w-3 h-3 opacity-60" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a></li>
-            <li><a href="https://src.xiii.me" class="hover:text-white transition">Bridge Node Firmware</a></li>
+          <h4 class="text-[12px] font-medium text-[#8f8f8f]">Product</h4>
+          <ul class="space-y-2.5 text-[13px] text-[#0d0d0d]">
+            <li><a href="#product" class="hover:text-[#5d5d5d] transition-colors">SRC Appliance</a></li>
+            <li><a href="#editions" class="hover:text-[#5d5d5d] transition-colors">Batch 01 Pricing</a></li>
+            <li><a href="/login" class="hover:text-[#5d5d5d] transition-colors">AI Console</a></li>
+            <li><a href="https://src.xiii.me" class="hover:text-[#5d5d5d] transition-colors">Bridge Node Firmware</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Direct Telephony -->
         <div class="space-y-3">
-          <h4 class="text-[11px] font-mono uppercase tracking-wider text-neutral-400 font-semibold">Telephony &amp; Voice</h4>
-          <ul class="space-y-2 text-xs text-neutral-400">
-            <li>
-              <span class="block text-[10px] text-neutral-500 font-mono">London HQ Receptionist:</span>
-              <a href="tel:+442081879090" class="hover:text-white text-neutral-300 font-mono transition font-medium">+44 20 8187 9090</a>
-            </li>
-            <li>
-              <span class="block text-[10px] text-neutral-500 font-mono">North America Receptionist:</span>
-              <a href="tel:+13614281313" class="hover:text-white text-neutral-300 font-mono transition font-medium">+1 (361) 428-1313</a>
-            </li>
-            <li><a href="https://lobby.labxiii.org" class="hover:text-white transition">LobbyStack AI Console</a></li>
-            <li><a href="mailto:aliganji@labxiii.org" class="hover:text-white transition">Executive: aliganji@labxiii.org</a></li>
+          <h4 class="text-[12px] font-medium text-[#8f8f8f]">Resources</h4>
+          <ul class="space-y-2.5 text-[13px] text-[#0d0d0d]">
+            <li><a href="/docs" class="hover:text-[#5d5d5d] transition-colors">Docs &amp; MCP Spec</a></li>
+            <li><a href="/src-poster.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-[#5d5d5d] transition-colors">Research Poster (PDF)</a></li>
+            <li><a href="https://github.com/Z23599848/src" target="_blank" rel="noopener noreferrer" class="hover:text-[#5d5d5d] transition-colors">GitHub</a></li>
+            <li><a href="https://status.labxiii.org" target="_blank" rel="noopener noreferrer" class="hover:text-[#5d5d5d] transition-colors">System Status</a></li>
           </ul>
         </div>
 
-        <!-- Col 4: Operations & Security -->
         <div class="space-y-3">
-          <h4 class="text-[11px] font-mono uppercase tracking-wider text-neutral-400 font-semibold">Governance &amp; Trust</h4>
-          <ul class="space-y-2 text-xs text-neutral-400">
-            <li><a href="https://status.labxiii.org" target="_blank" class="hover:text-white transition flex items-center space-x-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>System Health Status</span></a></li>
-            <li><a href="/privacy" class="hover:text-white transition">Privacy Notice (UK GDPR)</a></li>
-            <li><button type="button" onclick="window.LabXIIICookies && window.LabXIIICookies.openPreferences()" class="hover:text-white transition text-left">Cookie Preferences</button></li>
-            <li><a href="/terms" class="hover:text-white transition">Terms of Sale &amp; Service</a></li>
-            <li><a href="/login" class="hover:text-white transition">Administrator Portal</a></li>
-            <li><a href="mailto:compliance@labxiii.org" class="hover:text-white transition">KYC &amp; Legal Compliance</a></li>
+          <h4 class="text-[12px] font-medium text-[#8f8f8f]">Legal</h4>
+          <ul class="space-y-2.5 text-[13px] text-[#0d0d0d]">
+            <li><a href="/privacy" class="hover:text-[#5d5d5d] transition-colors">Privacy Notice</a></li>
+            <li><a href="/terms" class="hover:text-[#5d5d5d] transition-colors">Terms of Sale</a></li>
+            <li><button type="button" onclick="window.LabXIIICookies && window.LabXIIICookies.openPreferences()" class="hover:text-[#5d5d5d] transition-colors text-left cursor-pointer">Cookie Preferences</button></li>
+            <li><a href="mailto:compliance@labxiii.org" class="hover:text-[#5d5d5d] transition-colors">Legal Compliance</a></li>
           </ul>
         </div>
 
-      </div>
-
-      <!-- Bottom Bar (Vercel Style) -->
-      <div class="pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-neutral-500 gap-4">
-        <div>
-          &copy; 2026 LabXIII Ltd. All rights reserved. Registered in England &amp; Wales (CRN: 16523432).
-        </div>
-        <div class="flex items-center space-x-6 text-[11px]">
-          <a href="https://status.labxiii.org" target="_blank" class="flex items-center space-x-1.5 text-neutral-400 hover:text-white transition">
-            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-            <span>All Systems Operational</span>
-          </a>
-          <span class="text-neutral-700">·</span>
-          <span class="text-neutral-500">TLS 1.3 / SRTP Encrypted</span>
+        <div class="space-y-3">
+          <h4 class="text-[12px] font-medium text-[#8f8f8f]">Contact</h4>
+          <ul class="space-y-2.5 text-[13px] text-[#0d0d0d]">
+            <li><a href="mailto:aliganji@labxiii.org" class="hover:text-[#5d5d5d] transition-colors">aliganji@labxiii.org</a></li>
+            <li><a href="tel:+442081879090" class="hover:text-[#5d5d5d] transition-colors">+44 20 8187 9090</a></li>
+            <li><a href="tel:+13614281313" class="hover:text-[#5d5d5d] transition-colors">+1 (361) 428-1313</a></li>
+          </ul>
         </div>
       </div>
 
+      <div class="pt-8 border-t border-black/[0.08] flex flex-col sm:flex-row items-center justify-between text-[12px] text-[#5d5d5d] gap-3">
+        <div>&copy; 2026 Lab XIII Ltd · Registered in England &amp; Wales, CRN 16523432 · London, UK</div>
+        <div class="flex items-center space-x-2">
+          <img src="/logo_white.svg" alt="LabXIII" width="16" height="16" class="w-4 h-4 object-contain invert opacity-70">
+          <span>TLS 1.3 · Out-of-Band Physical AI</span>
+        </div>
+      </div>
     </div>
   </footer>
 
-  <!-- Auth Required Modal (Vercel Clean Minimal Style) -->
-  <div id="authModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md flex items-center justify-center p-4 hidden">
-    <div class="vercel-card rounded-2xl max-w-md w-full p-8 text-center relative shadow-2xl">
-      <button onclick="closeAuthModal()" class="absolute top-5 right-5 text-neutral-500 hover:text-white text-lg">✕</button>
-      <div class="w-12 h-12 rounded-full bg-white/[0.05] border border-white/10 text-white flex items-center justify-center mx-auto mb-4 text-xl">
-        🔐
-      </div>
-      <h3 class="text-xl font-bold text-white mb-2 tracking-tight">Account Required First</h3>
-      <p class="text-neutral-400 text-xs leading-relaxed mb-6">
-        Please sign in or create an account first so your subscription or hardware order is securely linked directly to your LabXIII account profile.
+  <!-- Auth Required Modal (OpenAI Clean Light Style) -->
+  <div id="authModal" class="fixed inset-0 z-50 bg-black/40 backdrop-blur-sm flex items-center justify-center p-4 hidden">
+    <div class="bg-white border border-black/10 rounded-3xl max-w-md w-full p-8 text-center relative shadow-2xl">
+      <button onclick="closeAuthModal()" aria-label="Close dialog" class="absolute top-5 right-5 text-[#5d5d5d] hover:text-[#0d0d0d] text-lg cursor-pointer">✕</button>
+      <h3 class="text-xl font-semibold text-[#0d0d0d] mb-2 tracking-tight">Sign in to continue</h3>
+      <p class="text-[#5d5d5d] text-[13px] leading-relaxed mb-6">
+        Sign in or create an account first so your subscription or hardware order is securely linked to your LabXIII profile.
       </p>
       <div class="space-y-2.5">
-        <a id="modalSignInBtn" href="/login" class="btn-vercel-primary w-full py-2.5 text-xs flex items-center justify-center space-x-1.5">
-          <span>Sign In to Existing Account →</span>
+        <a id="modalSignInBtn" href="/login" class="btn-oai-primary w-full py-2.5 text-[13px] flex items-center justify-center">
+          Sign In to Existing Account
         </a>
-        <a id="modalRegisterBtn" href="/login" class="btn-vercel-secondary w-full py-2.5 text-xs flex items-center justify-center">
-          <span>Create Free Account</span>
+        <a id="modalRegisterBtn" href="/login" class="btn-oai-secondary w-full py-2.5 text-[13px] flex items-center justify-center">
+          Create Free Account
         </a>
       </div>
     </div>
@@ -817,13 +530,13 @@
       const container = document.getElementById('navAuthContainer');
       if (container) {
         container.innerHTML = `
-          <div class="flex items-center space-x-3">
-            <span class="text-xs font-mono text-emerald-400 bg-white/[0.04] border border-emerald-500/30 px-3 py-1.5 rounded-full hidden sm:inline-block">
+          <div class="flex items-center space-x-2.5">
+            <span class="text-xs font-mono text-[#0d0d0d] bg-[#f4f4f4] border border-black/10 px-3 py-1.5 rounded-full hidden sm:inline-block">
               ● ${user.email}
             </span>
-            <a href="/login" class="btn-vercel-primary px-3.5 py-1.5 text-xs flex items-center space-x-1">
+            <a href="/login" class="btn-oai-primary px-4 py-2 text-[13px] inline-flex items-center space-x-1.5">
               <span>AI Console</span>
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              <span aria-hidden="true">↗</span>
             </a>
           </div>
         `;

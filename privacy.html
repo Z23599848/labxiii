@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy · Lab XIII Ltd</title>
+  <meta name="description" content="Privacy Notice and GDPR compliance statement for Lab XIII Ltd and the Semantic Remote Control (SRC) platform.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://labxiii.org/privacy">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LabXIII">
+  <meta property="og:url" content="https://labxiii.org/privacy">
+  <meta property="og:title" content="Privacy Policy · Lab XIII Ltd">
+  <meta property="og:description" content="Privacy Notice and GDPR compliance statement for Lab XIII Ltd and the Semantic Remote Control (SRC) platform.">
+  <meta property="og:image" content="https://labxiii.org/og-src-card.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy · Lab XIII Ltd">
+  <meta name="twitter:description" content="Privacy Notice and GDPR compliance statement for Lab XIII Ltd and the Semantic Remote Control (SRC) platform.">
+  <meta name="twitter:image" content="https://labxiii.org/og-src-card.jpg">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon-180x180.png">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css?v=20261208">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://labxiii.org/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy Policy",
+        "item": "https://labxiii.org/privacy"
+      }
+    ]
+  }
+  </script>
+  <script src="/cookie-consent.js" defer></script>
+
+  <!-- Matomo Tracking -->
+  <script>
+    var _paq = window._paq = window._paq || [];
+    _paq.push(['requireCookieConsent']);
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function() {
+      var u="//matomo.labxiii.org/";
+      _paq.push(['setTrackerUrl', u+'matomo.php']);
+      _paq.push(['setSiteId', '1']);
+      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+      g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+    })();
+    function updateMatomoConsent() {
+      try {
+        var raw = localStorage.getItem('labxiii_cookie_consent');
+        if (raw) {
+          var consent = JSON.parse(raw);
+          if (consent && consent.analytics) {
+            _paq.push(['rememberCookieConsentGiven']);
+            return;
+          }
+        }
+        _paq.push(['forgetCookieConsentGiven']);
+      } catch(e) {}
+    }
+    updateMatomoConsent();
+    window.addEventListener('labxiii_consent_updated', updateMatomoConsent);
+  </script>
+  <!-- End Matomo Tracking -->
+
+</head>
+<body class="font-sans bg-white text-[#0d0d0d] antialiased selection:bg-[#0d0d0d] selection:text-white">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/90 border-b border-black/[0.08]">
+    <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="/" class="flex items-center space-x-2.5">
+        <img src="/logo_white.svg" alt="LabXIII Logo" width="26" height="26" class="w-6 h-6 object-contain invert">
+        <span class="font-semibold tracking-tight text-[16px] text-[#0d0d0d]">LabXIII</span>
+      </a>
+      <div class="flex items-center space-x-5 text-[14px] font-medium text-[#5d5d5d]">
+        <a href="/" class="hover:text-[#0d0d0d] transition-colors">← Return Home</a>
+        <a href="/docs" class="hover:text-[#0d0d0d] transition-colors">Docs</a>
+        <a href="/terms" class="hover:text-[#0d0d0d] transition-colors">Terms of Service</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Legal Document -->
+  <main class="max-w-4xl mx-auto px-6 py-16">
+    <div class="mb-10">
+      <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-[#f4f4f4] text-xs font-mono text-[#5d5d5d] mb-4">
+        <span>UK GDPR &amp; DPA 2018 COMPLIANT</span>
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-semibold text-[#0d0d0d] tracking-tight">Privacy Notice &amp; Data Governance</h1>
+      <p class="mt-3 text-[#5d5d5d] text-sm">Last updated: November 6, 2026 · Official statement of Lab XIII Ltd</p>
+    </div>
+
+    <div class="glass-card rounded-3xl p-8 sm:p-12 space-y-10 text-sm text-[#5d5d5d] leading-relaxed">
+      
+      <section class="space-y-3">
+        <h2 class="text-xl font-semibold text-[#0d0d0d]">1. Data Controller Information</h2>
+        <p>
+          This Privacy Notice governs how <strong class="text-[#0d0d0d]">Lab XIII Ltd</strong> ("we", "us", "our") collects, uses, protects, and discloses personal data obtained through our website (<a href="https://labxiii.org" class="text-[#0d0d0d] underline">labxiii.org</a>), our cloud services (<a href="https://lobby.labxiii.org" class="text-[#0d0d0d] underline">lobby.labxiii.org</a>), and during the purchase and operation of our Semantic Remote Control (SRC) hardware appliances.
+        </p>
+        <div class="bg-white rounded-2xl p-4 border border-black/[0.08] font-mono text-xs text-[#5d5d5d] space-y-1">
+          <div><strong class="text-[#0d0d0d]">Company:</strong> Lab XIII Ltd (Registered in England &amp; Wales, CRN: 16523432)</div>
+          <div><strong class="text-[#0d0d0d]">Registered Office:</strong> Suite Ra01, 195-197 Wood Street, London, E17 3NU, United Kingdom</div>
+          <div><strong class="text-[#0d0d0d]">Privacy &amp; Compliance Officer:</strong> <a href="mailto:compliance@labxiii.org" class="text-[#0d0d0d] underline">compliance@labxiii.org</a></div>
+          <div><strong class="text-[#0d0d0d]">Information Commissioner’s Office (ICO):</strong> Registered data controller under UK GDPR.</div>
+        </div>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-semibold text-[#0d0d0d]">2. What Data We Collect</h2>
+        <ul class="list-disc pl-5 space-y-2 text-[#5d5d5d]">
+          <li><strong class="text-[#0d0d0d]">Account &amp; Contact Details:</strong> Name, corporate email address, billing address, phone number, and organization details when registering for accounts or pre-ordering hardware appliances.</li>
+          <li><strong class="text-[#0d0d0d]">Commercial &amp; Billing Data:</strong> Payment transaction identifiers processed securely via our Level 1 PCI-DSS compliant payment provider (Stripe). We never store raw credit card credentials on our servers.</li>
+          <li><strong class="text-[#0d0d0d]">Telephony Data:</strong> Inbound call logs, timestamps, caller ID metadata, and audio transcripts processed by our AI telephony receptionist to respond to inquiries and direct callers.</li>
+          <li><strong class="text-[#0d0d0d]">Technical &amp; Telemetry Data:</strong> IP address, browser user-agent, operating system details, and system diagnostic logs for security verification, load balancing, and anomaly detection.</li>
+          <li><strong class="text-[#0d0d0d]">SRC Appliance Isolation Notice:</strong> Physical appliance video capture (HDMI) and peripheral simulation (USB HID) operate out-of-band. Raw target video frames and keystrokes are transmitted only across the client’s designated end-to-end encrypted session and are not mined, stored, or used for model training by Lab XIII Ltd.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-semibold text-[#0d0d0d]">3. Lawful Basis for Processing</h2>
+        <p>Under Article 6 of the UK GDPR, we process your personal data based on the following legal grounds:</p>
+        <ul class="list-disc pl-5 space-y-2 text-[#5d5d5d]">
+          <li><strong class="text-[#0d0d0d]">Contractual Necessity:</strong> To fulfill pre-order reservations, dispatch physical hardware kits, provide AI console access, and issue billing invoices.</li>
+          <li><strong class="text-[#0d0d0d]">Legitimate Interests:</strong> To protect our network and appliances against abuse, detect fraudulent transactions, and maintain 99.9% service uptime.</li>
+          <li><strong class="text-[#0d0d0d]">Legal Obligation:</strong> To maintain VAT, corporate accounting, and regulatory tax records as required under UK statutory law.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-semibold text-[#0d0d0d]">4. Your Statutory Data Protection Rights</h2>
+        <p>As a data subject under UK and European privacy laws, you have specific rights, including:</p>
+        <ul class="list-disc pl-5 space-y-1.5 text-[#5d5d5d]">
+          <li><strong class="text-[#0d0d0d]">Right of Access:</strong> Request a full copy of the personal data we hold about you.</li>
+          <li><strong class="text-[#0d0d0d]">Right to Rectification:</strong> Request correction of inaccurate or incomplete personal records.</li>
+          <li><strong class="text-[#0d0d0d]">Right to Erasure ("Right to be Forgotten"):</strong> Request deletion of your personal data where no statutory retention obligations apply.</li>
+          <li><strong class="text-[#0d0d0d]">Right to Data Portability:</strong> Obtain your telemetry and session data in a structured, machine-readable format.</li>
+          <li><strong class="text-[#0d0d0d]">Right to Lodge a Complaint:</strong> You have the right to lodge a complaint directly with the UK Information Commissioner's Office (ICO) at <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer" class="text-[#0d0d0d] underline">ico.org.uk</a>.</li>
+        </ul>
+        <p class="pt-2">To exercise any of these rights, please email our Data Protection team directly at <a href="mailto:compliance@labxiii.org" class="text-[#0d0d0d] font-mono underline">compliance@labxiii.org</a>.</p>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-semibold text-[#0d0d0d]">5. Security &amp; Encryption Standards</h2>
+        <p>
+          We enforce strict defense-in-depth security architectures:
+        </p>
+        <ul class="list-disc pl-5 space-y-1.5 text-[#5d5d5d]">
+          <li>All transport traffic is enforced over TLS 1.3 with HSTS preloading.</li>
+          <li>Appliance communications utilize cryptographic mutual authentication and Zero Trust principles inspired by NIST SP 800-207 guidelines.</li>
+          <li>Physical hardware shipments undergo tamper-evident packaging and firmware cryptographic checksum verification.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-3">
+        <h2 class="text-xl font-semibold text-[#0d0d0d]">6. Cookies &amp; Tracking Technologies (PECR &amp; UK GDPR)</h2>
+        <p>
+          In accordance with Regulation 6 of the Privacy and Electronic Communications Regulations (PECR) and the UK General Data Protection Regulation (UK GDPR), LabXIII Ltd operates a strict prior opt-in consent model for non-essential cookies.
+        </p>
+        <div class="space-y-3 pt-2 text-[#5d5d5d]">
+          <div>
+            <strong class="text-[#0d0d0d]">Strictly Necessary Cookies (PECR Reg 6(4)):</strong>
+            <p class="text-sm">These cookies are strictly required to operate the service securely, maintain TLS session tokens, protect against Cross-Site Request Forgery (CSRF), and remember your cookie consent choices. Under UK law, these cannot be opted out of.</p>
+          </div>
+          <div>
+            <strong class="text-[#0d0d0d]">Analytical &amp; Performance Cookies:</strong>
+            <p class="text-sm">We only set performance and analytics cookies if you explicitly opt-in. These help us measure server latency, load balancing metrics, and platform navigation efficiency on an aggregated and anonymized basis.</p>
+          </div>
+          <div>
+            <strong class="text-[#0d0d0d]">Functional &amp; UI Preference Cookies:</strong>
+            <p class="text-sm">Store client-side preferences (such as code view themes and terminal displays). They are disabled by default until you grant consent.</p>
+          </div>
+        </div>
+        <div class="pt-4 flex items-center gap-3">
+          <button type="button" onclick="window.LabXIIICookies && window.LabXIIICookies.openPreferences()" class="btn-oai-primary px-5 py-2.5 text-xs flex items-center space-x-1.5 cursor-pointer">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            <span>Open Cookie Preferences Manager</span>
+          </button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-black/[0.08] bg-white py-10 px-6 text-xs text-[#5d5d5d]">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>&copy; 2026 Lab XIII Ltd. Registered in England &amp; Wales (CRN: 16523432).</div>
+      <div class="flex items-center space-x-6 text-[#0d0d0d]">
+        <a href="/" class="hover:text-[#5d5d5d] transition-colors">Home</a>
+        <a href="/terms" class="hover:text-[#5d5d5d] transition-colors">Terms</a>
+        <button type="button" onclick="window.LabXIIICookies && window.LabXIIICookies.openPreferences()" class="hover:text-[#5d5d5d] transition-colors cursor-pointer">Cookie Settings</button>
+        <a href="mailto:compliance@labxiii.org" class="hover:text-[#5d5d5d] transition-colors">Contact Legal</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

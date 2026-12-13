@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Order Confirmed — Lab XIII SRC</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-black: #0a0a0c;
+      --card-bg: rgba(18, 18, 24, 0.75);
+      --border-subtle: rgba(255, 255, 255, 0.1);
+      --emerald-accent: #10b981;
+      --emerald-glow: rgba(16, 185, 129, 0.25);
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background-color: var(--bg-black);
+      color: var(--text-main);
+      font-family: 'Inter', -apple-system, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      position: relative;
+      overflow-x: hidden;
+    }
+    .ambient-glow {
+      position: absolute;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, var(--emerald-glow) 0%, transparent 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      filter: blur(80px);
+      z-index: 0;
+      pointer-events: none;
+    }
+    .card {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 520px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      padding: 38px 32px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      text-align: center;
+    }
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 22px;
+      font-size: 1.1rem;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      border-radius: 9999px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: var(--emerald-accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+    p.desc {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+    .details-box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      padding: 16px;
+      border-radius: 12px;
+      text-align: left;
+      font-size: 0.88rem;
+      margin-bottom: 24px;
+    }
+    .details-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .details-row:last-child { margin-bottom: 0; }
+    .details-label { color: var(--text-muted); }
+    .details-value { color: #fff; font-weight: 500; font-family: 'JetBrains Mono', monospace; }
+    .shipping-box {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      color: #34d399;
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+    .btn {
+      width: 100%;
+      padding: 14px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: #fff;
+      color: #000;
+    }
+    .btn-primary:hover {
+      background: #e5e7eb;
+      transform: translateY(-1px);
+    }
+    .spinner {
+      border: 3px solid rgba(255,255,255,0.1);
+      border-top: 3px solid #10b981;
+      border-radius: 50%;
+      width: 38px;
+      height: 38px;
+      animation: spin 0.8s linear infinite;
+      margin: 20px auto;
+    }
+    @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+  </style>
+  <script src="/cookie-consent.js" defer></script>
+
+  <!-- Matomo Tracking -->
+  <script>
+    var _paq = window._paq = window._paq || [];
+    _paq.push(['requireCookieConsent']);
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function() {
+      var u="//matomo.labxiii.org/";
+      _paq.push(['setTrackerUrl', u+'matomo.php']);
+      _paq.push(['setSiteId', '1']);
+      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+      g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+    })();
+    function updateMatomoConsent() {
+      try {
+        var raw = localStorage.getItem('labxiii_cookie_consent');
+        if (raw) {
+          var consent = JSON.parse(raw);
+          if (consent && consent.analytics) {
+            _paq.push(['rememberCookieConsentGiven']);
+            return;
+          }
+        }
+        _paq.push(['forgetCookieConsentGiven']);
+      } catch(e) {}
+    }
+    updateMatomoConsent();
+    window.addEventListener('labxiii_consent_updated', updateMatomoConsent);
+  </script>
+  <!-- End Matomo Tracking -->
+
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <div class="card" id="mainCard">
+    <div class="logo-badge">
+      <img src="/assets/favicon-32x32.png" alt="Lab XIII" style="width:24px; height:24px;">
+      <span>LAB XIII // SRC</span>
+    </div>
+
+    <div id="loadingState">
+      <div class="spinner"></div>
+      <p style="color: var(--text-muted); font-size: 0.95rem;">Verifying your order with Stripe...</p>
+    </div>
+
+    <div id="contentState" style="display: none;">
+      <div class="status-pill" id="statusPill">
+        <span>●</span> Verified &amp; Linked to Your Account
+      </div>
+      <h1 id="titleHeader">Order Confirmed!</h1>
+      <p class="desc" id="descHeader">Your payment has been verified and permanently linked to your account.</p>
+      
+      <div class="details-box">
+        <div class="details-row">
+          <span class="details-label">Product</span>
+          <span class="details-value" id="itemTitle">SRC Product</span>
+        </div>
+        <div class="details-row">
+          <span class="details-label">Amount</span>
+          <span class="details-value" id="itemAmount">£0.00</span>
+        </div>
+        <div class="details-row">
+          <span class="details-label">Linked Account</span>
+          <span class="details-value" id="emailDisplay">user@example.com</span>
+        </div>
+        <div class="shipping-box" id="shippingBox" style="display: none;">
+          <strong>📦 Registered Shipping Destination:</strong><br>
+          <span id="shippingAddress"></span>
+        </div>
+      </div>
+
+      <a href="/login" class="btn btn-primary" id="continueBtn">
+        Open AI Console →
+      </a>
+      <p style="margin-top: 14px;">
+        <a href="/" style="color: var(--text-muted); font-size: 0.82rem; text-decoration: none;">Return to Homepage</a>
+      </p>
+    </div>
+
+    <div id="errorState" style="display: none;">
+      <div class="status-pill" style="background: rgba(239,68,68,0.1); border-color: rgba(239,68,68,0.3); color: #f87171;">
+        ✕ Verification Incomplete
+      </div>
+      <h1>Order Not Found</h1>
+      <p class="desc" id="errorDesc">No active Stripe checkout session was found or payment was not completed.</p>
+      <a href="/#editions" class="btn btn-primary" style="text-decoration:none;">
+        View Commercial Editions →
+      </a>
+      <p style="margin-top: 14px;">
+        <a href="/" style="color: var(--text-muted); font-size: 0.82rem; text-decoration: none;">Return to Homepage</a>
+      </p>
+    </div>
+  </div>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const sessionId = urlParams.get('session_id');
+
+    const loadingState = document.getElementById('loadingState');
+    const contentState = document.getElementById('contentState');
+    const errorState = document.getElementById('errorState');
+    const errorDesc = document.getElementById('errorDesc');
+    const emailDisplay = document.getElementById('emailDisplay');
+    const itemTitle = document.getElementById('itemTitle');
+    const itemAmount = document.getElementById('itemAmount');
+    const shippingBox = document.getElementById('shippingBox');
+    const shippingAddress = document.getElementById('shippingAddress');
+
+    function showError(msg) {
+      loadingState.style.display = 'none';
+      contentState.style.display = 'none';
+      errorState.style.display = 'block';
+      errorDesc.textContent = msg;
+    }
+
+    if (!sessionId) {
+      showError("Missing Stripe session reference.");
+    } else {
+      fetch(`/api/billing/session-info?session_id=${encodeURIComponent(sessionId)}`)
+        .then(res => res.json())
+        .then(data => {
+          if (!data.valid) {
+            showError("Unable to verify payment session.");
+            return;
+          }
+          loadingState.style.display = 'none';
+          contentState.style.display = 'block';
+
+          emailDisplay.textContent = data.customer_email || "Linked Account";
+          itemTitle.textContent = data.item_title || "SRC Appliance";
+          itemAmount.textContent = data.amount || "";
+
+          if (data.shipping) {
+            shippingBox.style.display = 'block';
+            shippingAddress.textContent = data.shipping;
+            document.getElementById('statusPill').innerHTML = '<span>●</span> Hardware Order Placed';
+            document.getElementById('titleHeader').textContent = 'Hardware Order Received!';
+            document.getElementById('descHeader').textContent = 'Your hardware appliance has been queued for Batch 01 dispatch to your verified shipping address.';
+          } else {
+            document.getElementById('statusPill').innerHTML = '<span>●</span> Subscription Active';
+            document.getElementById('titleHeader').textContent = 'Subscription Activated!';
+            document.getElementById('descHeader').textContent = 'Your £20/mo subscription is verified and active on your account.';
+          }
+        })
+        .catch(err => {
+          showError("Could not reach billing verification service: " + err.message);
+        });
+    }
+  </script>
+</body>
+</html>
